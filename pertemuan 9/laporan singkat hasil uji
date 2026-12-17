@@ -1,0 +1,25 @@
+LAPORAN HASIL UNIT TESTING — LAB PERTEMUAN 9
+
+Mata Kuliah: Pemrograman Berorientasi Objek (PBO)
+
+Topik: Exception Handling dan Unit Testing (PHPUnit)
+
+1. Ringkasan
+
+Implementasi custom exception (NilaiTidakValidException dan SaldoTidakCukupException) serta validasi pada class Siswa dan Rekening telah dibuat di folder src/ dan diuji menggunakan PHPUnit di folder tests/Lab9Test.php. Seluruh pengujian dijalankan melalui vendor/bin/phpunit dengan status OK.
+
+2. Rincian Skenario Pengujian
+
+Berhasil (1): testSetNilaiValidDalamRentang — mengatur nilai 85 dan memastikan getNilai() mengembalikan 85.
+
+Berhasil (2): testSetNilaiBatasBawahDanAtas — menguji nilai batas 0 dan 100 tersimpan dengan benar.
+
+Berhasil (3): testTarikSaldoBerhasil — menarik saldo 100000 dari saldo awal 250000 sehingga sisa saldo 150000.
+
+Gagal / Exception (4): testSetNilaiDiluarRentangMelemparException — memasukkan nilai 150 dan memastikan NilaiTidakValidException dilempar.
+
+Gagal / Exception (5): testTarikMelebihiSaldoMelemparException — menarik 100000 saat saldo 50000 dan memastikan SaldoTidakCukupException dilempar.
+
+3. Lampiran Hasil vendor/bin/phpunit
+
+(Tempelkan screenshot terminal hasil ./vendor/bin/phpunit berstatus OK di bagian bawah halaman ini.)
