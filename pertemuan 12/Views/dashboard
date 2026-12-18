@@ -1,0 +1,2 @@
+<h1>Dashboard Proyek</h1>
+<p>Total data entitas utama: <strong><?= e($totalItems) ?></strong></p>
